@@ -1,0 +1,233 @@
+2025-10-28 01:20:15 [INFO] (main) - Application starting up...
+2025-10-28 01:20:16 [DEBUG] (thread-1) - Configuration loaded successfully.
+2025-10-28 01:20:18 [INFO] (thread-2) - Connecting to database...
+2025-10-28 01:20:20 [WARN] (thread-2) - Database connection is slow.
+2025-10-28 01:20:21 [INFO] (main) - User login attempt for user_id=101.
+2025-10-28 01:20:22 [ERROR] (thread-1) - Critical Error: Failed to process payment for transaction_id=xyz-123.
+2025-10-28 01:20:23 [INFO] (main) - User login successful for user_id=102.
+2025-10-28 01:20:25 [DEBUG] (thread-3) - Caching user profile for user_id=102.
+2025-10-28 01:20:28 [ERROR] (thread-2) - NullPointerException at com.example.UserService:81
+2025-10-28 01:20:30 [INFO] (thread-1) - Starting batch job...
+2025-10-28 01:20:32 [WARN] (main) - Disk space is running low.
+2025-10-28 01:20:35 [INFO] (thread-3) - User logout for user_id=101.
+2025-10-28 01:20:38 [ERROR] (thread-3) - Security Alert: Unauthorized access attempt detected from IP 192.168.1.10.
+2025-10-28 01:20:40 [DEBUG] (thread-1) - Batch job part 1/5 complete.
+2025-10-28 01:20:45 [INFO] (main) - Application shutting down...
+2025-10-28 01:21:00 [INFO] (main) - Application restarted successfully.
+2025-10-28 01:21:02 [DEBUG] (thread-2) - Loading configuration from /etc/app/config.yml
+2025-10-28 01:21:05 [INFO] (thread-1) - Initializing cache service...
+2025-10-28 01:21:07 [INFO] (thread-3) - User login attempt for user_id=103.
+2025-10-28 01:21:09 [ERROR] (thread-3) - Authentication failed for user_id=103. Invalid password.
+2025-10-28 01:21:12 [INFO] (thread-2) - Database connection pool initialized with 20 connections.
+2025-10-28 01:21:15 [DEBUG] (thread-1) - Processing request queue, 45 items pending.
+2025-10-28 01:21:18 [WARN] (thread-4) - Memory usage at 85%, consider optimization.
+2025-10-28 01:21:20 [INFO] (main) - User login successful for user_id=104.
+2025-10-28 01:21:23 [INFO] (thread-5) - Processing order order_id=ORD-4567 for user_id=104.
+2025-10-28 01:21:26 [DEBUG] (thread-3) - Validating payment method for transaction_id=TXN-8901.
+2025-10-28 01:21:28 [ERROR] (thread-5) - Payment gateway timeout for transaction_id=TXN-8901.
+2025-10-28 01:21:30 [WARN] (thread-2) - Retrying payment transaction_id=TXN-8901, attempt 1/3.
+2025-10-28 01:21:33 [INFO] (thread-5) - Payment successful for transaction_id=TXN-8901.
+2025-10-28 01:21:35 [DEBUG] (thread-1) - Sending confirmation email to user_id=104.
+2025-10-28 01:21:38 [INFO] (thread-6) - User login attempt for user_id=105.
+2025-10-28 01:21:40 [INFO] (thread-6) - User login successful for user_id=105.
+2025-10-28 01:21:43 [DEBUG] (thread-4) - Loading user preferences for user_id=105.
+2025-10-28 01:21:45 [WARN] (main) - API rate limit approaching for service /api/v1/users.
+2025-10-28 01:21:48 [ERROR] (thread-7) - Connection refused to external service at https://api.partner.com
+2025-10-28 01:21:50 [INFO] (thread-2) - Starting scheduled maintenance task...
+2025-10-28 01:21:53 [DEBUG] (thread-8) - Cleaning up expired sessions, found 12 sessions.
+2025-10-28 01:21:55 [INFO] (thread-8) - Expired sessions cleaned successfully.
+2025-10-28 01:21:58 [WARN] (thread-3) - Slow query detected: SELECT * FROM orders WHERE status='pending' (3.2s)
+2025-10-28 01:22:00 [INFO] (thread-1) - User logout for user_id=102.
+2025-10-28 01:22:03 [DEBUG] (thread-5) - Batch job part 2/5 complete.
+2025-10-28 01:22:05 [ERROR] (thread-6) - OutOfMemoryError: Java heap space at com.example.DataProcessor:145
+2025-10-28 01:22:08 [WARN] (main) - System recovery initiated after memory error.
+2025-10-28 01:22:10 [INFO] (main) - Garbage collection completed, freed 2.5GB memory.
+2025-10-28 01:22:13 [INFO] (thread-9) - User login attempt for user_id=106.
+2025-10-28 01:22:15 [INFO] (thread-9) - User login successful for user_id=106.
+2025-10-28 01:22:18 [DEBUG] (thread-2) - Caching API response for endpoint /api/v1/products.
+2025-10-28 01:22:20 [INFO] (thread-4) - Processing analytics data for date=2025-10-27.
+2025-10-28 01:22:23 [WARN] (thread-7) - SSL certificate expires in 30 days for domain example.com
+2025-10-28 01:22:25 [ERROR] (thread-4) - Database deadlock detected, transaction rolled back.
+2025-10-28 01:22:28 [INFO] (thread-10) - Starting backup process...
+2025-10-28 01:22:30 [DEBUG] (thread-10) - Backing up database to /backup/db_2025-10-28.sql
+2025-10-28 01:22:35 [INFO] (thread-10) - Database backup completed successfully, size=4.2GB.
+2025-10-28 01:22:38 [INFO] (thread-3) - User logout for user_id=104.
+2025-10-28 01:22:40 [DEBUG] (thread-1) - Batch job part 3/5 complete.
+2025-10-28 01:22:43 [WARN] (thread-5) - Cache hit ratio dropped to 45%, consider cache tuning.
+2025-10-28 01:22:45 [ERROR] (thread-8) - Failed to send notification to user_id=105, service unavailable.
+2025-10-28 01:22:48 [INFO] (thread-11) - User login attempt for user_id=107.
+2025-10-28 01:22:50 [ERROR] (thread-11) - Account locked for user_id=107 due to multiple failed attempts.
+2025-10-28 01:22:53 [INFO] (thread-6) - Processing refund for transaction_id=TXN-7788.
+2025-10-28 01:22:55 [DEBUG] (thread-6) - Refund amount: $125.50 for transaction_id=TXN-7788.
+2025-10-28 01:22:58 [INFO] (thread-6) - Refund processed successfully for transaction_id=TXN-7788.
+2025-10-28 01:23:00 [WARN] (main) - Thread pool exhausted, queuing new requests.
+2025-10-28 01:23:03 [INFO] (thread-12) - User login attempt for user_id=108.
+2025-10-28 01:23:05 [INFO] (thread-12) - User login successful for user_id=108.
+2025-10-28 01:23:08 [DEBUG] (thread-7) - Fetching product catalog, 1200 items.
+2025-10-28 01:23:10 [ERROR] (thread-9) - Redis connection timeout, falling back to database.
+2025-10-28 01:23:13 [WARN] (thread-2) - Duplicate order detected: order_id=ORD-9999
+2025-10-28 01:23:15 [INFO] (thread-4) - Generating daily report for date=2025-10-27.
+2025-10-28 01:23:18 [DEBUG] (thread-4) - Report generation progress: 25%
+2025-10-28 01:23:20 [INFO] (thread-13) - User logout for user_id=105.
+2025-10-28 01:23:23 [DEBUG] (thread-1) - Batch job part 4/5 complete.
+2025-10-28 01:23:25 [ERROR] (thread-10) - File not found: /data/import/customers.csv
+2025-10-28 01:23:28 [INFO] (thread-5) - Starting system health check...
+2025-10-28 01:23:30 [DEBUG] (thread-5) - Checking database connectivity... OK
+2025-10-28 01:23:33 [DEBUG] (thread-5) - Checking cache service... OK
+2025-10-28 01:23:35 [DEBUG] (thread-5) - Checking external API... FAILED
+2025-10-28 01:23:38 [WARN] (thread-5) - External API health check failed, alerting operations team.
+2025-10-28 01:23:40 [INFO] (thread-14) - User login attempt for user_id=109.
+2025-10-28 01:23:43 [INFO] (thread-14) - User login successful for user_id=109.
+2025-10-28 01:23:45 [DEBUG] (thread-8) - Processing webhook callback from payment_gateway.
+2025-10-28 01:23:48 [INFO] (thread-8) - Webhook processed: payment confirmed for order_id=ORD-5555.
+2025-10-28 01:23:50 [ERROR] (thread-3) - SQL syntax error in query: SELCT * FROM users WHERE id=110
+2025-10-28 01:23:53 [WARN] (thread-11) - Image upload size exceeds limit: 12MB > 10MB
+2025-10-28 01:23:55 [INFO] (thread-6) - User logout for user_id=106.
+2025-10-28 01:23:58 [DEBUG] (thread-4) - Report generation progress: 50%
+2025-10-28 01:24:00 [INFO] (thread-15) - User login attempt for user_id=110.
+2025-10-28 01:24:03 [INFO] (thread-15) - User login successful for user_id=110.
+2025-10-28 01:24:05 [DEBUG] (thread-7) - Loading shipping options for region=US-WEST.
+2025-10-28 01:24:08 [ERROR] (thread-12) - API request failed: 503 Service Unavailable for endpoint /api/v1/inventory
+2025-10-28 01:24:10 [WARN] (thread-2) - Database connection pool at 90% capacity.
+2025-10-28 01:24:13 [INFO] (thread-9) - Processing bulk import, 5000 records.
+2025-10-28 01:24:15 [DEBUG] (thread-9) - Import progress: 20% (1000/5000)
+2025-10-28 01:24:18 [DEBUG] (thread-1) - Batch job part 5/5 complete.
+2025-10-28 01:24:20 [INFO] (thread-1) - Batch job completed successfully.
+2025-10-28 01:24:23 [ERROR] (thread-13) - Network partition detected, some nodes unreachable.
+2025-10-28 01:24:25 [WARN] (main) - Cluster health degraded, running on 3/5 nodes.
+2025-10-28 01:24:28 [INFO] (thread-10) - Rebalancing data across available nodes...
+2025-10-28 01:24:30 [DEBUG] (thread-4) - Report generation progress: 75%
+2025-10-28 01:24:33 [INFO] (thread-16) - User login attempt for user_id=111.
+2025-10-28 01:24:35 [INFO] (thread-16) - User login successful for user_id=111.
+2025-10-28 01:24:38 [DEBUG] (thread-5) - Syncing user data with CRM system.
+2025-10-28 01:24:40 [ERROR] (thread-5) - CRM sync failed: Authentication token expired.
+2025-10-28 01:24:43 [WARN] (thread-8) - Deprecated API endpoint called: /api/v1/legacy/users
+2025-10-28 01:24:45 [INFO] (thread-11) - User logout for user_id=108.
+2025-10-28 01:24:48 [DEBUG] (thread-9) - Import progress: 40% (2000/5000)
+2025-10-28 01:24:50 [INFO] (thread-6) - Processing subscription renewal for user_id=109.
+2025-10-28 01:24:53 [DEBUG] (thread-6) - Charging $29.99 to payment method ending in 4242.
+2025-10-28 01:24:55 [INFO] (thread-6) - Subscription renewed successfully for user_id=109.
+2025-10-28 01:24:58 [ERROR] (thread-14) - Elasticsearch query timeout after 10s.
+2025-10-28 01:25:00 [WARN] (thread-3) - High CPU usage detected on node-02: 92%
+2025-10-28 01:25:03 [DEBUG] (thread-4) - Report generation progress: 100%
+2025-10-28 01:25:05 [INFO] (thread-4) - Daily report generated: /reports/daily_2025-10-27.pdf
+2025-10-28 01:25:08 [INFO] (thread-17) - User login attempt for user_id=112.
+2025-10-28 01:25:10 [ERROR] (thread-17) - CAPTCHA validation failed for user_id=112.
+2025-10-28 01:25:13 [INFO] (thread-7) - User logout for user_id=109.
+2025-10-28 01:25:15 [DEBUG] (thread-9) - Import progress: 60% (3000/5000)
+2025-10-28 01:25:18 [WARN] (main) - Firewall rule update required, applying new rules...
+2025-10-28 01:25:20 [INFO] (main) - Firewall rules updated successfully.
+2025-10-28 01:25:23 [ERROR] (thread-12) - Message queue overflow, dropping 15 messages.
+2025-10-28 01:25:25 [INFO] (thread-18) - User login attempt for user_id=113.
+2025-10-28 01:25:28 [INFO] (thread-18) - User login successful for user_id=113.
+2025-10-28 01:25:30 [DEBUG] (thread-2) - Refreshing OAuth tokens for 25 active sessions.
+2025-10-28 01:25:33 [INFO] (thread-10) - Data rebalancing completed, cluster health restored.
+2025-10-28 01:25:35 [WARN] (thread-5) - Log file size exceeds 1GB, initiating rotation.
+2025-10-28 01:25:38 [DEBUG] (thread-9) - Import progress: 80% (4000/5000)
+2025-10-28 01:25:40 [INFO] (thread-15) - User logout for user_id=110.
+2025-10-28 01:25:43 [ERROR] (thread-8) - Foreign key constraint violation in table orders.
+2025-10-28 01:25:45 [INFO] (thread-19) - User login attempt for user_id=114.
+2025-10-28 01:25:48 [INFO] (thread-19) - User login successful for user_id=114.
+2025-10-28 01:25:50 [DEBUG] (thread-11) - Compressing archived logs, processing 2.5GB data.
+2025-10-28 01:25:53 [WARN] (thread-6) - Rate limiting activated for IP 203.0.113.42
+2025-10-28 01:25:55 [INFO] (thread-13) - Starting nightly cleanup job...
+2025-10-28 01:25:58 [DEBUG] (thread-13) - Removing temporary files older than 7 days.
+2025-10-28 01:26:00 [DEBUG] (thread-9) - Import progress: 100% (5000/5000)
+2025-10-28 01:26:03 [INFO] (thread-9) - Bulk import completed successfully, 5000 records imported.
+2025-10-28 01:26:05 [ERROR] (thread-4) - Index corruption detected in search service.
+2025-10-28 01:26:08 [WARN] (thread-4) - Rebuilding search index, this may take several minutes.
+2025-10-28 01:26:10 [INFO] (thread-16) - User logout for user_id=111.
+2025-10-28 01:26:13 [DEBUG] (thread-7) - Processing image thumbnails, queue size: 234
+2025-10-28 01:26:15 [INFO] (thread-20) - User login attempt for user_id=115.
+2025-10-28 01:26:18 [INFO] (thread-20) - User login successful for user_id=115.
+2025-10-28 01:26:20 [WARN] (main) - Application approaching max connection limit: 980/1000
+2025-10-28 01:26:23 [ERROR] (thread-3) - S3 bucket access denied for bucket: app-data-backup
+2025-10-28 01:26:25 [INFO] (thread-12) - Sending weekly newsletter to 15000 subscribers.
+2025-10-28 01:26:28 [DEBUG] (thread-12) - Newsletter delivery progress: 10%
+2025-10-28 01:26:30 [INFO] (thread-18) - User logout for user_id=113.
+2025-10-28 01:26:33 [DEBUG] (thread-13) - Cleanup job: deleted 1247 temporary files.
+2025-10-28 01:26:35 [INFO] (thread-13) - Nightly cleanup completed successfully.
+2025-10-28 01:26:38 [ERROR] (thread-14) - Webhook delivery failed to https://customer.webhook.com/events
+2025-10-28 01:26:40 [WARN] (thread-14) - Scheduling webhook retry in 5 minutes.
+2025-10-28 01:26:43 [INFO] (thread-21) - User login attempt for user_id=116.
+2025-10-28 01:26:45 [INFO] (thread-21) - User login successful for user_id=116.
+2025-10-28 01:26:48 [DEBUG] (thread-5) - Validating user permissions for resource_id=RES-999.
+2025-10-28 01:26:50 [INFO] (thread-19) - User logout for user_id=114.
+2025-10-28 01:26:53 [DEBUG] (thread-12) - Newsletter delivery progress: 25%
+2025-10-28 01:26:55 [ERROR] (thread-10) - Transaction timeout after 30s for transaction_id=TXN-3344.
+2025-10-28 01:26:58 [WARN] (thread-8) - Concurrent modification detected, resolving conflict...
+2025-10-28 01:27:00 [INFO] (thread-8) - Conflict resolved using last-write-wins strategy.
+2025-10-28 01:27:03 [INFO] (thread-22) - User login attempt for user_id=117.
+2025-10-28 01:27:05 [ERROR] (thread-22) - Account suspended for user_id=117 due to policy violation.
+2025-10-28 01:27:08 [DEBUG] (thread-4) - Search index rebuild progress: 30%
+2025-10-28 01:27:10 [INFO] (thread-20) - User logout for user_id=115.
+2025-10-28 01:27:13 [WARN] (main) - JVM heap usage at 90%, triggering garbage collection.
+2025-10-28 01:27:15 [INFO] (main) - Full GC completed, freed 1.8GB memory.
+2025-10-28 01:27:18 [DEBUG] (thread-12) - Newsletter delivery progress: 50%
+2025-10-28 01:27:20 [INFO] (thread-23) - User login attempt for user_id=118.
+2025-10-28 01:27:23 [INFO] (thread-23) - User login successful for user_id=118.
+2025-10-28 01:27:25 [ERROR] (thread-6) - Credit card declined for transaction_id=TXN-5566.
+2025-10-28 01:27:28 [INFO] (thread-21) - User logout for user_id=116.
+2025-10-28 01:27:30 [DEBUG] (thread-7) - Processing recommendation engine for user_id=118.
+2025-10-28 01:27:33 [WARN] (thread-15) - Session timeout extended for user_id=118, admin override.
+2025-10-28 01:27:35 [INFO] (thread-11) - Archiving old orders, processing records from 2023.
+2025-10-28 01:27:38 [DEBUG] (thread-11) - Archive progress: 15% (3000/20000)
+2025-10-28 01:27:40 [ERROR] (thread-9) - LDAP authentication service unreachable.
+2025-10-28 01:27:43 [DEBUG] (thread-12) - Newsletter delivery progress: 75%
+2025-10-28 01:27:45 [INFO] (thread-24) - User login attempt for user_id=119.
+2025-10-28 01:27:48 [INFO] (thread-24) - User login successful for user_id=119.
+2025-10-28 01:27:50 [WARN] (thread-2) - Cookie size exceeds recommended limit: 6KB > 4KB
+2025-10-28 01:27:53 [DEBUG] (thread-4) - Search index rebuild progress: 60%
+2025-10-28 01:27:55 [INFO] (thread-23) - User logout for user_id=118.
+2025-10-28 01:27:58 [ERROR] (thread-13) - Failed to acquire distributed lock for resource: inventory_update
+2025-10-28 01:28:00 [DEBUG] (thread-12) - Newsletter delivery progress: 100%
+2025-10-28 01:28:03 [INFO] (thread-12) - Weekly newsletter sent successfully to 14832 subscribers.
+2025-10-28 01:28:05 [INFO] (thread-25) - User login attempt for user_id=120.
+2025-10-28 01:28:08 [INFO] (thread-25) - User login successful for user_id=120.
+2025-10-28 01:28:10 [WARN] (main) - Certificate rotation scheduled for 2025-11-15.
+2025-10-28 01:28:13 [DEBUG] (thread-11) - Archive progress: 35% (7000/20000)
+2025-10-28 01:28:15 [ERROR] (thread-5) - Invalid JSON payload in webhook request.
+2025-10-28 01:28:18 [INFO] (thread-24) - User logout for user_id=119.
+2025-10-28 01:28:20 [DEBUG] (thread-4) - Search index rebuild progress: 90%
+2025-10-28 01:28:23 [INFO] (thread-26) - User login attempt for user_id=121.
+2025-10-28 01:28:25 [INFO] (thread-26) - User login successful for user_id=121.
+2025-10-28 01:28:28 [WARN] (thread-8) - Slow database query detected: 5.8s for complex join operation.
+2025-10-28 01:28:30 [DEBUG] (thread-10) - Calculating monthly revenue report...
+2025-10-28 01:28:33 [INFO] (thread-10) - Monthly revenue: $487,234.56 for period 2025-10.
+2025-10-28 01:28:35 [DEBUG] (thread-4) - Search index rebuild complete.
+2025-10-28 01:28:38 [INFO] (thread-4) - Search service restored, all indices operational.
+2025-10-28 01:28:40 [ERROR] (thread-16) - DNS resolution failed for hostname: internal.service.local
+2025-10-28 01:28:43 [INFO] (thread-25) - User logout for user_id=120.
+2025-10-28 01:28:45 [DEBUG] (thread-11) - Archive progress: 60% (12000/20000)
+2025-10-28 01:28:48 [WARN] (thread-3) - API response time degraded: average 2.5s (target: 500ms)
+2025-10-28 01:28:50 [INFO] (thread-27) - User login attempt for user_id=122.
+2025-10-28 01:28:53 [INFO] (thread-27) - User login successful for user_id=122.
+2025-10-28 01:28:55 [DEBUG] (thread-7) - Loading personalized dashboard for user_id=122.
+2025-10-28 01:28:58 [ERROR] (thread-14) - Stripe webhook signature verification failed.
+2025-10-28 01:29:00 [INFO] (thread-26) - User logout for user_id=121.
+2025-10-28 01:29:03 [DEBUG] (thread-11) - Archive progress: 85% (17000/20000)
+2025-10-28 01:29:05 [WARN] (main) - Load balancer health check failed for backend-03.
+2025-10-28 01:29:08 [INFO] (main) - Removing backend-03 from active pool.
+2025-10-28 01:29:10 [INFO] (thread-28) - User login attempt for user_id=123.
+2025-10-28 01:29:13 [INFO] (thread-28) - User login successful for user_id=123.
+2025-10-28 01:29:15 [DEBUG] (thread-12) - Syncing inventory levels with warehouse system.
+2025-10-28 01:29:18 [ERROR] (thread-12) - Warehouse API returned 500 Internal Server Error.
+2025-10-28 01:29:20 [INFO] (thread-27) - User logout for user_id=122.
+2025-10-28 01:29:23 [DEBUG] (thread-11) - Archive progress: 100% (20000/20000)
+2025-10-28 01:29:25 [INFO] (thread-11) - Order archival completed, 20000 records archived.
+2025-10-28 01:29:28 [WARN] (thread-6) - Duplicate email notification suppressed for user_id=123.
+2025-10-28 01:29:30 [INFO] (thread-29) - User login attempt for user_id=124.
+2025-10-28 01:29:33 [INFO] (thread-29) - User login successful for user_id=124.
+2025-10-28 01:29:35 [DEBUG] (thread-5) - Prefetching data for dashboard widgets.
+2025-10-28 01:29:38 [ERROR] (thread-18) - MongoDB connection lost, attempting reconnection...
+2025-10-28 01:29:40 [INFO] (thread-18) - MongoDB reconnected successfully.
+2025-10-28 01:29:43 [INFO] (thread-28) - User logout for user_id=123.
+2025-10-28 01:29:45 [WARN] (thread-9) - Background job queue length: 487 jobs pending.
+2025-10-28 01:29:48 [INFO] (thread-30) - User login attempt for user_id=125.
+2025-10-28 01:29:50 [INFO] (thread-30) - User login successful for user_id=125.
+2025-10-28 01:29:53 [DEBUG] (thread-4) - Expiring user sessions inactive for 24+ hours.
+2025-10-28 01:29:55 [INFO] (thread-4) - Expired 87 inactive sessions.
+2025-10-28 01:29:58 [ERROR] (thread-15) - Failed to publish event to Kafka topic: user-activity
+2025-10-28 01:30:00 [INFO] (thread-29) - User logout for user_id=124.
+2025-10-28 01:30:03 [INFO] (main) - Application health check passed, all systems operational.
+2025-10-28 01:30:05 [INFO] (main) - Scheduled maintenance window in 2 hours.
